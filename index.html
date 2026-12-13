@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#2f5d93">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Shelter">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-192.png">
+  <title>Shelter Stream</title>
+  <script type="module" crossorigin src="./assets/index-CNRNqt19.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-x4pNdt_6.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="vignette" aria-hidden="true"></div>
+
+  <!-- Was ist als Nächstes zu tun? (nur Symbol, kein Text) -->
+  <div id="goal" aria-label="Nächstes Ziel"><canvas width="160" height="160"></canvas></div>
+
+  <!-- Kapitelkarte -->
+  <div id="chapter"><canvas width="200" height="200"></canvas><div class="num"></div></div>
+
+  <!-- Münzen und Futter -->
+  <div id="res" aria-label="Münzen und Futter"></div>
+
+  <!-- Tage (Sonnen-Symbole) -->
+  <div id="days" aria-label="Tage"></div>
+
+  <!-- Nacht beim Schlafen -->
+  <div id="night"><canvas width="220" height="220"></canvas><div class="stars"></div></div>
+
+  <!-- Fahrrad: auf- und absteigen -->
+  <div id="bikeBtn" aria-label="Fahrrad"><canvas width="96" height="96"></canvas></div>
+
+  <!-- Ton an/aus -->
+  <div id="sound" aria-label="Ton an oder aus"><canvas width="96" height="96"></canvas></div>
+
+  <!-- Minispiel Zwetschken pflücken -->
+  <div id="plums"></div>
+
+  <!-- Hütte anmalen, Gartenbeet -->
+  <div id="paint"></div>
+  <div id="garden"></div>
+
+  <!-- Untersuchen und Baden -->
+  <div id="exam"></div>
+
+  <!-- Minispiel Holz hacken -->
+  <div id="chop"></div>
+
+  <div id="stick" aria-hidden="true">
+    <div class="stick-base"></div>
+    <div class="stick-knob"></div>
+  </div>
+
+  <!-- Hinweis ohne Lesen: Finger-Symbol, das zieht -->
+  <div id="hint" aria-label="Mit dem Finger ziehen, um zu laufen">
+    <div class="finger"></div>
+  </div>
+
+  <div id="loading">
+    <div class="paw"></div>
+    <div class="msg">Shelter Stream</div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+Filmabend: Videos hier hineinlegen (z. B. episode1.mp4) und in videos.json eintragen:
+
+[
+  { "file": "episode1.mp4" },
+  { "file": "episode2.mp4" }
+]
+
+Abends erscheint dann an der Hütte ein Film-Symbol. Die Videos werden als Bilder (erstes Bild des Films) gezeigt.
+Am besten MP4 (H.264), damit es auf jedem Handy läuft.

@@ -1,0 +1,2 @@
+Instrument-Aufnahmen aus dem Fluid-Soundfont (FluidR3_GM, Frank Wen), vorbereitet von gleitz/midi-js-soundfonts.
+Lizenz: Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/). Nur jeder 3. Halbton, im Spiel umgestimmt.
